@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le Petit Bouchon — Restaurant à Carmaux</title>
+<meta name="description" content="Une bonne table pour se régaler à Carmaux">
+<meta name="theme-color" content="#14283F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Palette : gris clair (fond) · bleu nuit (texte) · vert d'eau (accent) */
+:root{--fond:#F2F6F9;--encre:#14283F;--accent:#0D7A65;--clair:#DCEAF0;--blanc:#fff;
+--titre:"Outfit",system-ui,sans-serif;--texte:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--fond);color:var(--encre);font:17px/1.6 var(--texte);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.bandeau{background:#0B1A2B;color:#D5E3EE;font-size:13px;line-height:1.4;padding:8px 16px;text-align:center}
+.bandeau a{color:#fff;font-weight:600}
+/* ---------- Hero plein écran : formes géométriques ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+padding:72px 24px 88px;overflow:hidden;isolation:isolate;color:#fff;
+background:linear-gradient(160deg,#1B3657 0%,var(--encre) 55%,#0B1A2B 100%)}
+.formes{position:absolute;z-index:-1;inset:0;pointer-events:none}
+.formes i{position:absolute;display:block;border-radius:36px;transform:rotate(18deg)}
+.formes i:nth-child(1){width:260px;height:260px;right:-90px;top:8%;background:linear-gradient(135deg,#12A386,var(--accent));opacity:.85}
+.formes i:nth-child(2){width:150px;height:150px;right:90px;top:30%;border:2px solid rgba(255,255,255,.25)}
+.formes i:nth-child(3){width:90px;height:90px;left:-30px;bottom:9%;background:rgba(255,255,255,.07)}
+.surtitre{display:inline-block;align-self:flex-start;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
+background:rgba(18,163,134,.18);color:#8FE3CF;border-radius:999px;padding:6px 14px;margin-bottom:20px}
+h1{font-family:var(--titre);font-weight:700;font-size:clamp(44px,13vw,100px);line-height:1;letter-spacing:-.03em;max-width:12ch}
+.accroche{font-size:clamp(19px,5vw,24px);line-height:1.45;margin:20px 0 34px;max-width:26ch;color:#C9D8E6}
+.bouton{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 30px;
+border-radius:16px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:18px;
+box-shadow:0 14px 30px -14px rgba(13,122,101,.9);transition:transform .15s}
+.bouton:hover{transform:translateY(-2px)}
+.bouton svg{width:22px;height:22px}
+.hero .bouton{background:#fff;color:var(--encre)}
+.bouton.clair{background:var(--blanc);color:var(--encre);border:2px solid var(--encre);box-shadow:none}
+/* ---------- Sections ---------- */
+section{padding:72px 24px}
+.contenu{max-width:980px;margin:0 auto}
+h2{font-family:var(--titre);font-weight:700;font-size:clamp(32px,8vw,48px);line-height:1.1;letter-spacing:-.02em;margin-bottom:28px}
+h2 small{display:block;font-family:var(--texte);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.presentation p{font-family:var(--titre);font-weight:500;font-size:clamp(22px,5.6vw,30px);line-height:1.4}
+.services{background:var(--blanc)}
+.services ul{list-style:none;padding:0;display:grid;gap:14px}
+.services li{background:var(--fond);border-radius:20px;padding:24px;border-left:6px solid var(--accent)}
+.services h3{font-family:var(--titre);font-size:22px;font-weight:700;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.services h3 svg{width:22px;height:22px;color:var(--accent)}
+.services p{color:#3F5168}
+.horaires table{width:100%;max-width:560px;border-collapse:separate;border-spacing:0 8px;font-size:18px}
+.horaires th,.horaires td{padding:14px 18px;background:var(--blanc);text-align:left;vertical-align:top}
+.horaires th{font-weight:600;border-radius:14px 0 0 14px}
+.horaires td{text-align:right;border-radius:0 14px 14px 0}
+.adresse{background:var(--blanc)}
+.adresse .bloc{display:grid;gap:24px}
+.adresse address{font-style:normal;font-size:20px;display:flex;gap:12px;align-items:flex-start}
+.adresse address svg{flex:none;width:26px;height:26px;color:var(--accent);margin-top:3px}
+.carte{width:100%;height:320px;border:0;border-radius:20px;background:var(--clair)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+footer{background:var(--encre);color:#C9D8E6;padding:40px 24px 120px;font-size:14px;line-height:1.7}
+footer .contenu>*+*{margin-top:6px}
+footer strong{color:#fff;font-family:var(--titre);font-size:24px}
+footer a{color:#fff}
+/* Bouton d'appel fixe en bas : apparaît sur mobile quand on a quitté le haut de page (CSS seul, sans JS) */
+.appel-fixe{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:10}
+@supports (animation-timeline:scroll()){@media (max-width:759px){
+ .appel-fixe{display:flex;visibility:hidden;opacity:0;animation:apparait linear both;animation-timeline:scroll(root);animation-range:70vh 90vh}
+}}
+@keyframes apparait{to{visibility:visible;opacity:1}}
+@media (min-width:760px){
+ .hero{padding:96px 8vw}
+ .formes i:nth-child(1){width:440px;height:440px;right:6vw;top:22%}
+ .formes i:nth-child(2){width:220px;height:220px;right:36vw;top:58%}
+ section{padding:104px 8vw}
+ .presentation .contenu{display:grid;grid-template-columns:1fr 2fr;gap:48px}
+ .services ul{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+ .adresse .bloc{grid-template-columns:1fr 1.3fr;align-items:center}
+ .carte{height:380px}
+ footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="i-lieu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+ <symbol id="i-coche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+
+<div class="bandeau" role="note">Maquette de démonstration non officielle · Marwen</div>
+
+<header class="hero">
+ <div class="formes" aria-hidden="true"><i></i><i></i><i></i></div>
+ <p class="surtitre">Restaurant · Carmaux</p>
+ <h1>Le Petit Bouchon</h1>
+ <p class="accroche">Une bonne table pour se régaler à Carmaux</p>
+ <div><a class="bouton" href="tel:+33563366347"><svg aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a></div>
+</header>
+
+<main>
+
+<section class="presentation" id="presentation"><div class="contenu">
+ <h2><small>Bienvenue</small>Qui sommes-nous</h2>
+ <p>Un restaurant accueillant où l&#x27;on prend le temps de bien manger. Venez vous mettre à table à Carmaux, on s&#x27;occupe du reste.</p>
+</div></section>
+
+
+
+<section class="services" id="services"><div class="contenu">
+ <h2><small>Ce que nous faisons</small>Nos services</h2>
+ <ul>
+  <li><h3><svg aria-hidden="true"><use href="#i-coche"/></svg>Cuisine du restaurant</h3><p>Des plats préparés avec soin pour vous faire plaisir.</p></li>
+  <li><h3><svg aria-hidden="true"><use href="#i-coche"/></svg>Repas sur place</h3><p>Installez-vous à table et laissez-vous servir.</p></li>
+  <li><h3><svg aria-hidden="true"><use href="#i-coche"/></svg>Accueil</h3><p>Un service attentionné pour passer un bon moment.</p></li>
+
+ </ul>
+</div></section>
+
+
+
+
+
+<section class="adresse" id="adresse"><div class="contenu">
+ <h2><small>Nous trouver</small>Adresse</h2>
+ <div class="bloc">
+  <div>
+   <address><svg aria-hidden="true"><use href="#i-lieu"/></svg><span>1 Boulevard du Rajol, 81400 Carmaux</span></address>
+   <div class="actions">
+    <a class="bouton" href="tel:+33563366347"><svg aria-hidden="true"><use href="#i-tel"/></svg>05 63 36 63 47</a>
+    
+   </div>
+  </div>
+  
+ </div>
+</div></section>
+
+</main>
+
+<footer><div class="contenu">
+ <p><strong>Le Petit Bouchon</strong></p>
+ <p>Restaurant à Carmaux</p>
+ <p>Éditeur de cette maquette : Marwen — <a href="mailto:marwenchbiki999@gmail.com">marwenchbiki999@gmail.com</a> — SIRET : en cours</p>
+ <p>Carte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributeurs OpenStreetMap</a></p>
+</div></footer>
+
+<a class="bouton appel-fixe" href="tel:+33563366347"><svg aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a>
+</body>
+</html>
