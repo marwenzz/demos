@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bérénils — Boulangerie à Pessac</title>
+<meta name="description" content="Le bon goût du pain à Pessac">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Bérénils — Boulangerie à Pessac">
+<meta property="og:description" content="Le bon goût du pain à Pessac">
+<meta property="og:url" content="https://marwenzz.github.io/demos/berenils-pessac/">
+<meta property="og:image" content="https://marwenzz.github.io/demos/berenils-pessac/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aperçu de la maquette du site de Bérénils">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..900,100;1,9..144,400..900,100&amp;family=Work+Sans:wght@400;500;600&amp;display=swap">
+<!-- Modèle « boulangerie » généré par design/convertir_maquettes.py depuis design/Boulangerie.dc.html : ne pas modifier à la main -->
+<style>
+body{margin:0;font-family:'Work Sans', system-ui, sans-serif;color:#3A2212;background:#F7EEDF}
+a{color:#723812}a:hover{color:#3A2212}
+.gal::-webkit-scrollbar{display:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .1em 0;margin-bottom:-.1em}
+.w>span{display:inline-block;animation:rise 1s cubic-bezier(.16,.8,.2,1) both;animation-delay:calc(var(--d) * 110ms + 250ms)}
+@keyframes rise{from{transform:translateY(108%) rotate(4deg)}}
+.fi{animation:fi .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--fd,.8s)}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}}
+.kb{animation:kb 18s cubic-bezier(.2,.6,.2,1) both}
+@keyframes kb{from{transform:scale(1.16)}to{transform:scale(1.02)}}
+.grow{transform-origin:top;animation:grow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0) * 60ms + 200ms)}
+@keyframes grow{from{transform:scaleY(0)}}
+.pop{animation:pop 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0) * 140ms + 150ms)}
+@keyframes pop{from{opacity:0;transform:scale(.82) translateY(20px)}}
+.sway{transform-origin:12% 50%;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(3deg)}}
+.draw{animation:draw 1.4s cubic-bezier(.6,0,.2,1) both;animation-delay:.2s}
+@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.drop{animation:drop 1s cubic-bezier(.3,1.4,.5,1) both;animation-delay:.15s}
+@keyframes drop{from{transform:translateY(-105%)}}
+.mq{display:flex;overflow:hidden}
+.mq>div{display:flex;align-items:center;flex-shrink:0;animation:mq var(--mq,32s) linear infinite}
+.mq:hover>div,.mq:active>div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-100%)}}
+.bt{position:relative;transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,filter .2s;-webkit-tap-highlight-color:transparent}
+.bt:hover{box-shadow:0 0 0 6px var(--glow),0 10px 30px -8px var(--glow)}
+.bt:active{transform:scale(.95);box-shadow:0 0 0 10px var(--glow),0 0 36px 4px var(--glow);filter:brightness(1.08)}
+.bt:focus-visible{outline:3px solid #723812;outline-offset:3px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;padding:0 24px 4px;scrollbar-width:none}
+.gal>figure{scroll-snap-align:start}
+[data-js] .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform 1s cubic-bezier(.16,.8,.2,1)}
+[data-js] .rv[data-in]{opacity:1;transform:none}
+[data-js] .st>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .8s cubic-bezier(.16,.8,.2,1);transition-delay:calc(var(--i) * 95ms)}
+[data-js] .st[data-in]>*{opacity:1;transform:none}
+.cb{transition:transform .55s cubic-bezier(.16,.8,.2,1),opacity .4s ease}
+[data-js]:not([data-past]) .cb{transform:translateY(120%);opacity:0;pointer-events:none}
+@supports (animation-timeline: view()){
+ .px{animation:px linear both;animation-timeline:view()}
+ @keyframes px{from{transform:translateY(-7%)}to{transform:translateY(7%)}}
+ .hpx{animation:hpx linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+ @keyframes hpx{to{transform:translateY(28%)}}
+ .gw{animation:gw linear both;animation-timeline:view()}
+ @keyframes gw{from{transform:translateX(4%)}to{transform:translateX(-46%)}}
+}
+@media (prefers-reduced-motion: reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ [data-js] .rv,[data-js] .st>*{opacity:1!important;transform:none!important}
+ .mq{overflow-x:auto}
+}
+
+td.ferme{color:#553D2F!important}
+/* ---- Badge « Ouvert maintenant / Fermé » (caché par défaut, affiché par le JavaScript) ---- */
+.statut{align-self:flex-start;white-space:nowrap;margin-top:5px;font-size: 13px;font-weight:600;line-height:1.5;padding:1px 9px 1px 8px;border:1px solid currentColor;border-radius:999px}
+.statut>span:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;background:#3FA66B}
+.statut>[data-etat=ferme]:before{background:#D0573F}
+/* ---- Tailles des noms longs (classe calculée par assemblage.classe_nom) ---- */
+.nom-l{--k:1}.nom-m{--k:.82}.nom-s{--k:.66}.nom-xs{--k:.52}
+/* ---- Téléphone : le mot géant décoratif serait coupé au milieu (« ffure ») : retiré (audit 2026-12-20, point 8) ---- */
+@media (max-width:899px){div:has(>.gw){display:none!important}}
+/* ---- Ordinateur : contenu limité à 1200 px, marges de 48 px ---- */
+@media (min-width:900px){
+ .hero h1{--zh1:1.6}
+ .hero-txt{padding-left:max(48px,calc(50% - 552px))!important;padding-right:max(48px,calc(50% - 552px))!important}
+ .hero-txt>*{max-width:760px}
+ .hero-txt>p[style*="32ch"]{font-size:21px!important}
+ .hero-carte{width:min(820px,calc(100% - 96px));margin-left:auto!important;margin-right:auto!important;padding-left:48px!important;padding-right:48px!important}
+ .hero-carte>*>*{max-width:none}
+ .hero-pic{margin-left:max(48px,calc(50% - 552px))!important;margin-right:max(48px,calc(50% - 552px))!important}
+ section[aria-label="Infos pratiques"]{padding-left:max(32px,calc(50% - 568px));padding-right:max(32px,calc(50% - 568px))}
+ section[aria-label="Infos pratiques"]>*{flex-basis:240px!important;padding-top:24px!important;padding-bottom:24px!important}
+ .mq{font-size:44px!important}.mq>div{animation-duration:40s}
+ section[aria-label="Présentation"],#services,#acces,footer{padding-left:max(48px,calc(50% - 552px))!important;padding-right:max(48px,calc(50% - 552px))!important}
+ section[aria-label="Présentation"]>p{font-size:42px!important;max-width:26ch}
+ .gw{font-size:260px!important}
+ h2{font-size:78px!important}
+ #services>ul,#services>ol{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));column-gap:48px}
+ section[aria-label="Galerie"]>div.rv:first-child,section[aria-label="Galerie"]>p{padding-left:max(48px,calc(50% - 552px))!important;padding-right:max(48px,calc(50% - 552px))!important}
+ .gal{padding:0 max(48px,calc(50% - 552px)) 4px;scroll-padding-inline:max(48px,calc(50% - 552px))}
+ .gal>figure{flex:0 0 min(440px,40%)!important;height:520px!important}
+ #acces{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;align-items:start}
+ #acces>h2{grid-column:1/-1}
+ #acces>table,#acces>p{grid-column:1;grid-row:2/span 3}
+ #acces>div{grid-column:2}
+ #acces iframe{height:340px!important}
+ footer{flex-direction:row!important;flex-wrap:wrap;column-gap:48px;padding-bottom:56px!important}
+ footer>p:first-child{flex:1 0 100%}
+ .cb{left:auto!important;right:28px!important;bottom:28px!important;padding:0!important;background:none!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+ .cb .bt{box-shadow:0 14px 34px -10px rgba(0,0,0,.5)}
+}
+</style>
+<script>if('IntersectionObserver'in window)document.documentElement.setAttribute('data-js','')</script>
+</head>
+<body>
+<div style="position: sticky; top: 0; z-index: 5; background: #3A2212; color: #F7EEDF; font-family: 'Work Sans', system-ui, sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.01em; line-height: 1.25; text-align: center; padding: 6px 10px; min-height: 28px; box-sizing: border-box; text-wrap: balance">Maquette de démonstration non officielle · Marwen</div>
+
+<section class="hero" aria-label="Accueil" style="min-height: calc(100svh - 28px); position: relative; overflow: hidden; background: #F7EEDF; display: flex; flex-direction: column">
+  <div class="hero-pic" style="flex: 1 1 auto; min-height: 200px; position: relative; margin: 16px 16px 0">
+    <div class="hpx" style="position: absolute; inset: 0; border-radius: 200px 200px 22px 22px; overflow: hidden"><div class="kb" style="position: absolute; inset: 0"><img src="photos/boulangerie-37778431-800.webp" srcset="photos/boulangerie-37778431-560.webp 560w, photos/boulangerie-37778431-800.webp 800w, photos/boulangerie-37778431-1156.webp 1156w" sizes="(max-width: 899px) 100vw, 50vw" fetchpriority="high" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 200px 200px 22px 22px;"></div></div>
+    
+  </div>
+  <div class="hero-txt" style="padding: 22px 24px 28px; display: flex; flex-direction: column; gap: 12px">
+<p class="fi" style="--fd: .1s; margin: 0; font-family: 'Work Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #723812">Boulangerie · <span style="white-space: nowrap">Pessac</span></p>
+<h1 class="nom-l" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: calc(44px * var(--k, 1) * var(--zh1, 1)); line-height: 1.0; font-weight: 700; font-variation-settings: 'SOFT' 100; letter-spacing: -0.01em;  color: #3A2212; text-align: left; overflow-wrap: break-word; hyphens: auto"><span class="w"><span style="--d: 0">Bérénils</span></span> </h1>
+<p class="fi" style="--fd: 0.95s; margin: 0; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.45; color: #3A2212; max-width: 32ch">Le bon goût du pain à Pessac</p>
+<div class="fi" style="--fd: 1.10s; display: flex; flex-wrap: wrap; gap: 10px; width: 100%; margin-top: 4px">
+  <a class="bt" href="tel:+33556458967" style="--glow: rgba(138, 69, 24, 0.25); flex: 1 1 140px; min-height: 56px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; box-sizing: border-box; border-radius: 14px; text-decoration: none; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; font-weight: 600; background: #723812; color: #FFF8EC; border: 2px solid #723812;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF8EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span style="white-space: nowrap">Appeler</span></a>
+  
+  <a class="bt" href="#services" style="--glow: rgba(138, 69, 24, 0.25); flex: 1 1 140px; min-height: 56px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; box-sizing: border-box; border-radius: 14px; text-decoration: none; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; font-weight: 600; background: transparent; color: #3A2212; border: 2px solid #3A2212;"><span style="white-space: nowrap">Découvrir</span></a>
+</div>
+<p class="fi" style="--fd: 1.25s; margin: 0; display: flex; gap: 8px; align-items: center; justify-content: flex-start; font-family: 'Work Sans', system-ui, sans-serif; font-size: 14px; color: #723812"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#723812" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>92 Avenue du Docteur Albert Schweitzer, Pessac</span></p></div>
+  <div data-sentinel="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 1px; height: 1px"></div>
+</section>
+
+<section aria-label="Infos pratiques" style="background: #3A2212; display: flex; flex-wrap: wrap">
+  <div style="flex: 1 1 150px; display: flex; gap: 10px; align-items: flex-start; padding: 18px 16px; box-sizing: border-box; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7B65C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #D6C1A5">Horaires</span><span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 15px; line-height: 1.35; color: #F7EEDF">Tous les jours</span><span class="statut" style="color:#F7EEDF" data-horaires="[[[420,1200]],[[420,1200]],[[420,1200]],[[420,1200]],[[420,1200]],[[420,1200]],[[420,1200]]]" hidden><span data-etat="ouvert" hidden>Ouvert maintenant</span><span data-etat="ferme" hidden>Fermé</span></span></span></div>
+  <a href="https://www.openstreetmap.org/?mlat=44.802886&amp;mlon=-0.614055#map=18/44.802886/-0.614055" style="flex: 1 1 100%; order: 3; display: flex; gap: 10px; align-items: flex-start; padding: 18px 16px; box-sizing: border-box; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7B65C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #D6C1A5">Adresse</span><span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 15px; line-height: 1.35; color: #F7EEDF">92 Avenue du Docteur Albert Schweitzer<br>33600 Pessac</span></span></a>
+  <a href="tel:+33556458967" style="flex: 1 1 150px; display: flex; gap: 10px; align-items: flex-start; padding: 18px 16px; box-sizing: border-box; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7B65C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #D6C1A5">Téléphone</span><span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 15px; line-height: 1.35; color: #F7EEDF"><span style="white-space: nowrap">05 56 45 89 67</span></span></span></a>
+</section>
+<div class="mq" aria-hidden="true" style="background: #3A2212; padding: 18px 0; font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 600; font-size: 28px; color: #F7EEDF"><div style="gap: 26px; padding-right: 26px; "><span style="white-space: nowrap">Pains</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Viennoiseries</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Conseils</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Pains</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Viennoiseries</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Conseils</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span></div><div aria-hidden="true" style="gap: 26px; padding-right: 26px; "><span style="white-space: nowrap">Pains</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Viennoiseries</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Conseils</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Pains</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Viennoiseries</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span><span style="white-space: nowrap">Conseils</span><span aria-hidden="true" style="width: 9px; height: 26px; border-radius: 50%; background: #E7B65C; transform: rotate(32deg)"></span></div></div>
+
+<section aria-label="Présentation" style="padding: 56px 24px 8px; display: flex; flex-direction: column; gap: 20px">
+  <div class="rv"><div aria-hidden="true" style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 26px; border-radius: 50%; background: #723812; transform: rotate(32deg)"></span><span style="width: 8px; height: 26px; border-radius: 50%; background: #723812; transform: rotate(32deg)"></span><span style="width: 8px; height: 26px; border-radius: 50%; background: #723812; transform: rotate(32deg)"></span></div></div>
+  <p class="rv" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 23px; line-height: 1.4; color: #3A2212">Une boulangerie accueillante à Pessac, où le pain se choisit avec plaisir. Poussez la porte, on vous sert avec le sourire.</p>
+</section>
+<div aria-hidden="true" style="overflow: hidden; padding: 30px 0 0"><div class="gw" style="white-space: nowrap; width: max-content; font-family: 'Fraunces', Georgia, serif; line-height: 0.9; font-size: 140px; font-weight: 900; font-variation-settings: 'SOFT' 100; background-color: #723812; background-image: repeating-linear-gradient(-58deg, transparent 0 14px, #E7B65C 14px 18px); -webkit-background-clip: text; background-clip: text; color: transparent">Pain · Fournil · Pain</div></div>
+
+<section id="services" aria-label="Nos fournées" style="padding: 44px 24px 48px; display: flex; flex-direction: column; gap: 24px; ">
+  <h2 class="rv" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 50px; line-height: 0.98; font-weight: 700; font-variation-settings: 'SOFT' 100; color: #3A2212; overflow-wrap: break-word">Nos fournées</h2>
+  <ul class="st" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0"><li style="--i: 0; display: flex; gap: 16px; padding: 20px 0; border-bottom: 1.5px dashed #D9C3A1"><span aria-hidden="true" style="width: 10px; height: 32px; border-radius: 50%; background: #723812; transform: rotate(32deg); flex-shrink: 0; margin: 0 6px"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 23px; font-weight: 650; font-variation-settings: 'SOFT' 100">Pains</span><span style="font-size: 15px; line-height: 1.45; color: #553D2F">Du bon pain pour accompagner tous vos repas.</span></span></li><li style="--i: 1; display: flex; gap: 16px; padding: 20px 0; border-bottom: 1.5px dashed #D9C3A1"><span aria-hidden="true" style="width: 10px; height: 32px; border-radius: 50%; background: #723812; transform: rotate(32deg); flex-shrink: 0; margin: 0 6px"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 23px; font-weight: 650; font-variation-settings: 'SOFT' 100">Viennoiseries</span><span style="font-size: 15px; line-height: 1.45; color: #553D2F">De quoi vous offrir une petite douceur gourmande.</span></span></li><li style="--i: 2; display: flex; gap: 16px; padding: 20px 0; border-bottom: 1.5px dashed #D9C3A1"><span aria-hidden="true" style="width: 10px; height: 32px; border-radius: 50%; background: #723812; transform: rotate(32deg); flex-shrink: 0; margin: 0 6px"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 23px; font-weight: 650; font-variation-settings: 'SOFT' 100">Conseils</span><span style="font-size: 15px; line-height: 1.45; color: #553D2F">On vous aide à choisir selon vos envies.</span></span></li></ul>
+</section>
+
+
+<section aria-label="Galerie" style="padding: 48px 0 52px; display: flex; flex-direction: column; gap: 18px">
+  <div class="rv" style="padding: 0 24px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px">
+    <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 50px; line-height: 0.98; font-weight: 700; font-variation-settings: 'SOFT' 100; color: #3A2212">Galerie</h2>
+    <span style="font-family: 'Work Sans', system-ui, sans-serif; font-size: 14px; color: #553D2F; display: flex; gap: 6px; align-items: center; white-space: nowrap">Faites glisser <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="gal rv" role="region" aria-label="Photos, défilement horizontal" tabindex="0"><figure style="margin: 0; flex: 0 0 76%; height: 340px; position: relative; overflow: hidden; border-radius: 14px"><div class="px" style="position: absolute; inset: -9% 0"><img src="photos/boulangerie-8105063-560.webp" srcset="photos/boulangerie-8105063-560.webp 560w, photos/boulangerie-8105063-800.webp 800w, photos/boulangerie-8105063-982.webp 982w" sizes="(max-width: 899px) 100vw, 50vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0;"></div></figure><figure style="margin: 0; flex: 0 0 76%; height: 300px; position: relative; overflow: hidden; border-radius: 14px"><div class="px" style="position: absolute; inset: -9% 0"><img src="photos/boulangerie-14998121-560.webp" srcset="photos/boulangerie-14998121-560.webp 560w, photos/boulangerie-14998121-800.webp 800w, photos/boulangerie-14998121-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0;"></div></figure><figure style="margin: 0; flex: 0 0 76%; height: 340px; position: relative; overflow: hidden; border-radius: 14px"><div class="px" style="position: absolute; inset: -9% 0"><img src="photos/boulangerie-36169353-560.webp" srcset="photos/boulangerie-36169353-560.webp 560w, photos/boulangerie-36169353-800.webp 800w, photos/boulangerie-36169353-1156.webp 1156w" sizes="(max-width: 899px) 100vw, 50vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0;"></div></figure><figure style="margin: 0; flex: 0 0 76%; height: 300px; position: relative; overflow: hidden; border-radius: 14px"><div class="px" style="position: absolute; inset: -9% 0"><img src="photos/boulangerie-40600911-560.webp" srcset="photos/boulangerie-40600911-560.webp 560w, photos/boulangerie-40600911-800.webp 800w, photos/boulangerie-40600911-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0;"></div></figure><figure style="margin: 0; flex: 0 0 76%; height: 340px; position: relative; overflow: hidden; border-radius: 14px"><div class="px" style="position: absolute; inset: -9% 0"><img src="photos/boulangerie-36096926-560.webp" srcset="photos/boulangerie-36096926-560.webp 560w, photos/boulangerie-36096926-800.webp 800w, photos/boulangerie-36096926-1200.webp 1200w" sizes="(max-width: 899px) 100vw, 50vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0;"></div></figure><figure style="margin: 0; flex: 0 0 76%; height: 300px; position: relative; overflow: hidden; border-radius: 14px"><div class="px" style="position: absolute; inset: -9% 0"><img src="photos/boulangerie-30403209-560.webp" srcset="photos/boulangerie-30403209-560.webp 560w, photos/boulangerie-30403209-800.webp 800w, photos/boulangerie-30403209-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" loading="lazy" decoding="async" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0;"></div></figure></div>
+  <p style="margin: 0; padding: 0 24px; font-family: 'Work Sans', system-ui, sans-serif; font-size: 14px; color: #553D2F">Photos d'illustration : elles seront remplacées par celles de votre commerce.</p>
+</section>
+
+
+<section id="acces" aria-label="Horaires et accès" style="padding: 52px 24px 48px; display: flex; flex-direction: column; gap: 22px; background: #EFDFC5">
+  <h2 class="rv" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 50px; line-height: 0.98; font-weight: 700; font-variation-settings: 'SOFT' 100; color: #3A2212; overflow-wrap: break-word">Horaires &amp; accès</h2>
+  
+    <table class="rv" style="width: 100%; border-collapse: collapse; font-family: 'Work Sans', system-ui, sans-serif; font-size: 16px; color: #3A2212"><caption style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Horaires d'ouverture</caption><tbody><tr><th scope="row" style="text-align: left; font-weight: 500; padding: 12px 0; border-bottom: 1px solid #D9C3A1">Tous les jours</th><td class="ouvert" style="text-align: right; padding: 12px 0; border-bottom: 1px solid #D9C3A1; color: #3A2212">7 h – 20 h</td></tr></tbody></table>
+  
+  
+  <div class="rv" style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#723812" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p style="margin: 0; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.45; color: #3A2212">92 Avenue du Docteur Albert Schweitzer<br>33600 Pessac</p></div>
+  <div class="rv carte-osm" style="position: relative; height: 210px; border-radius: 14px; overflow: hidden; background: rgba(127, 127, 127, 0.16)"><a href="https://www.openstreetmap.org/?mlat=44.802886&amp;mlon=-0.614055#map=18/44.802886/-0.614055" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: inherit; font-weight: 600; text-decoration: underline">Voir sur la carte</a><iframe title="Carte OpenStreetMap" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.618055,44.800886,-0.610055,44.804886&amp;layer=mapnik&amp;marker=44.802886,-0.614055" loading="lazy" style="position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0"></iframe></div>
+  <div class="rv" style="display: flex"><a class="bt" href="https://www.openstreetmap.org/?mlat=44.802886&amp;mlon=-0.614055#map=18/44.802886/-0.614055" style="--glow: rgba(138, 69, 24, 0.25); flex: 1 1 140px; min-height: 56px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; box-sizing: border-box; border-radius: 14px; text-decoration: none; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; font-weight: 600; background: transparent; color: #3A2212; border: 2px solid #3A2212;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3A2212" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg><span style="white-space: nowrap">Itinéraire</span></a></div>
+</section>
+
+<aside id="offre" data-offre aria-label="Message de Marwen, l'éditeur de cette maquette" style="background: #ECECEA; color: #1D1D1B; padding: 40px 20px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; text-align: left">
+  <div style="max-width: 520px; margin: 0 auto; background: #FFFFFF; border: 1px solid #D4D4D0; border-radius: 14px; padding: 26px 22px; box-shadow: 0 2px 10px rgba(0,0,0,.06)">
+    <p style="margin: 0 0 6px; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: #45453F">Un mot de Marwen, qui a réalisé cette maquette</p>
+    <h2 style="margin: 0 0 14px; font-size: 24px; line-height: 1.25; font-weight: 700; color: #1D1D1B; font-family: inherit">Ce site vous plaît ? Il peut devenir le vôtre.</h2>
+    <p style="margin: 0 0 4px; font-size: 32px; font-weight: 800; color: #1D1D1B">40 €</p>
+    <p style="margin: 0 0 14px; font-size: 15px; color: #45453F">prix de lancement, réservé aux 5 premiers commerces</p>
+    <ul style="margin: 0 0 20px; padding-left: 20px; font-size: 16px; line-height: 1.6; color: #2B2B27">
+      <li>votre site en ligne sur une adresse gratuite</li>
+      <li>vos vraies photos à la place des photos d'exemple</li>
+      <li>vos horaires vérifiés avec vous</li>
+      <li>une série de retouches</li>
+    </ul>
+    <a href="mailto:marwenchbiki999@gmail.com?subject=Je%20veux%20le%20site%20de%20B%C3%A9r%C3%A9nils&amp;body=Bonjour%20Marwen%2C%0A%0AJ%27ai%20vu%20la%20maquette%20du%20site%20de%20B%C3%A9r%C3%A9nils%20%28Pessac%29%20%3A%20https%3A//marwenzz.github.io/demos/berenils-pessac/%0AJe%20suis%20int%C3%A9ress%C3%A9%28e%29.%20Pouvez-vous%20me%20recontacter%20%3F%0A%0A" style="display: block; text-align: center; background: #1D1D1B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 15px 18px; border-radius: 10px">Je le veux</a>
+    <p style="margin: 14px 0 0; font-size: 15px; color: #45453F">Sinon, je le retire, sans engagement.</p>
+    <p style="margin: 6px 0 0; font-size: 14px; color: #45453F">Marwen · <a href="mailto:marwenchbiki999@gmail.com" style="color: #1D1D1B">marwenchbiki999@gmail.com</a></p>
+  </div>
+</aside>
+<footer style="padding: 40px 24px 120px; background: #3A2212; display: flex; flex-direction: column; gap: 10px">
+  <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 26px; line-height: 1.1; font-variation-settings: 'SOFT' 100; color: #F7EEDF">Bérénils</p>
+  <p style="margin: 0; font-family: 'Work Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.55; color: #D6C1A5">Maquette de démonstration non officielle réalisée par Marwen. Ce site n'est pas le site officiel du commerce. · <a style="color: inherit" href="https://www.facebook.com/BoulangerieBerenils/" target="_blank" rel="noopener">Facebook</a></p>
+  <p style="margin: 0; font-family: 'Work Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.55; color: #D6C1A5">Éditeur de cette maquette : Marwen · <a style="color: inherit" href="mailto:marwenchbiki999@gmail.com">marwenchbiki999@gmail.com</a></p>
+  <p style="margin: 0; font-family: 'Work Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.55; color: #D6C1A5">Photos : Giovanna Kamimura / Pexels, solod sha Content creator / Pexels, Nino Sanger / Pexels, Ervasa / Pexels, Votso Sothu / Pexels, Paola Graphisme / Pexels, James Collington / Pexels · Carte © <a style="color: inherit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributeurs OpenStreetMap</a></p>
+</footer>
+
+<div class="cb" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; padding: 12px 16px 18px; background: rgba(247, 238, 223, 0.82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid #D9C3A1; display: flex">
+  <div style="display: flex; flex: 1"><a class="bt" href="tel:+33556458967" style="--glow: rgba(138, 69, 24, 0.25); flex: 1 1 140px; min-height: 60px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; box-sizing: border-box; border-radius: 14px; text-decoration: none; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; font-weight: 600; background: #723812; color: #FFF8EC; border: 2px solid #723812;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF8EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span style="white-space: nowrap">Appeler · 05 56 45 89 67</span></a></div>
+  
+</div>
+<script>
+/* Badge « Ouvert maintenant / Fermé » : calculé à l'heure de Paris avec les horaires écrits dans la page.
+   Les deux textes existent déjà (cachés) : on affiche le bon. Données absentes ou illisibles : rien ne s'affiche. */
+(function(){
+ var b=document.querySelector('.statut[data-horaires]');
+ if(!b)return;
+ try{
+  var s=JSON.parse(b.getAttribute('data-horaires'));   /* du lundi au dimanche : [[début, fin] en minutes] */
+  if(!Array.isArray(s)||s.length!==7)return;
+  var t={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',
+   minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){t[x.type]=x.value});
+  var j=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(t.weekday),m=t.hour*60+ +t.minute;
+  if(j<0||isNaN(m))return;
+  var o=s[j].some(function(r){return m>=r[0]&&(r[1]<=r[0]||m<r[1])})   /* plage du jour (fin après minuit permise) */
+   ||s[(j+6)%7].some(function(r){return r[1]<=r[0]&&m<r[1]});        /* plage de la veille qui finit après minuit */
+  b.querySelector('[data-etat="'+(o?'ouvert':'ferme')+'"]').hidden=false;
+  b.hidden=false;
+ }catch(e){}
+})();
+/* Animations au défilement : le JavaScript ne fait que poser des marques, tout le contenu existe déjà. */
+(function(){
+ var d=document.documentElement;                     /* la balise <html> */
+ if(!('IntersectionObserver'in window))return;        /* vieux navigateur : page simplement visible */
+ /* 1) Quand un bloc .rv / .st entre à l'écran, on lui met data-in (le CSS le fait apparaître) */
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){e.target.setAttribute('data-in','');io.unobserve(e.target)}})},
+  {threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ document.querySelectorAll('.rv,.st').forEach(function(n){io.observe(n)});
+ /* 2) Quand le bas du premier écran est dépassé, data-past fait monter le bouton « Appeler » */
+ var s=document.querySelector('[data-sentinel]');
+ if(s)new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting&&e.boundingClientRect.top<40)d.setAttribute('data-past','');
+  else d.removeAttribute('data-past')})}).observe(s);
+})();
+</script>
+</body>
+</html>
